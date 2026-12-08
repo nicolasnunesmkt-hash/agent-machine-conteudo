@@ -81,4 +81,4 @@ Siga esta ordem, como a equipe do produto faz:
 
 ## 10. Aprofundar posts curtos
 
-Nos dias em que o servidor não aceita post novo, a tarefa é reescrever um post curto da lista `aprofundar` na versão longa, com o mesmo slug, mantendo o que já foi dito (os fatos são aprovados) e seguindo todo este guia. Enviar com `"atualizar": true`.
+Nos dias em que o servidor não aceita post novo, a tarefa é reescrever um post curto da lista `aprofundar` na versão longa, com o mesmo slug, mantendo o que já foi dito (os fatos são aprovados) e seguindo todo este guia. No JSON: `"aprofunda": true` e `"atualizado"` com a data de hoje, sem `data`.
