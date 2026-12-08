@@ -1,0 +1,373 @@
+[
+ {
+  "slug": "onde-ficam-os-dados-da-empresa-na-ia",
+  "titulo": "Onde ficam os dados da empresa quando você usa IA",
+  "palavra_chave": "onde ficam os dados da empresa quando você usa ia",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "Antes de colocar preço, cliente e decisões da empresa numa IA, vale saber onde isso fica guardado. No Agent Machine, fica numa pasta no seu computador.",
+  "base": "No Agent Machine, a memória da empresa fica numa pasta no seu computador. O produto não guarda essa memória em servidor próprio. Os agentes leem a pasta pelo Claude Code, na sua conta da Anthropic.\n- A pergunta certa antes de começar: Onde fica o que eu contar para a IA? Preço, cliente, margem e decisão são dados da empresa. Vale saber onde moram antes de entregar.\n- Uma pasta de textos: O segundo cérebro é uma pasta de textos no seu computador, que abre no Obsidian, um programa gratuito. Você pode abrir, ler e corrigir cada nota.\n- Quem lê: Os agentes leem essa pasta pelo Claude Code, o programa da Anthropic, na sua conta. O Agent Machine não guarda a sua memória em servidor nosso.\n- Nada se apaga: O que deixou de valer vai para o Arquivo, em vez de sumir. Assim dá para saber o que mudou e quando."
+ },
+ {
+  "slug": "como-pedir-para-a-ia-entregar-pronto",
+  "titulo": "Como pedir para a IA entregar o trabalho pronto",
+  "palavra_chave": "como pedir para a ia",
+  "intencao": "informacional",
+  "agentes": [
+   "orquestrador",
+   "revisor"
+  ],
+  "briefing": "O pedido que vira entrega pronta: objetivo, para quem, onde vai ser usado, o que já existe, o que não pode e como saber que ficou bom. Dar 3 pedidos ruins reescritos como bons, para copiar. Mostrar que a memória da empresa tira metade desse trabalho do pedido."
+ },
+ {
+  "slug": "calendario-de-posts-com-ia",
+  "titulo": "Calendário de posts com IA que conhece a empresa",
+  "palavra_chave": "calendário de posts com ia que conhece a empresa",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "Calendário bom é específico a ponto de outra pessoa escrever o post sem perguntar. Veja a mistura de posts que atrai, dá confiança e vende.",
+  "base": "Um calendário de posts que funciona mistura objetivos: metade para atrair, um terço para dar confiança e um quinto para vender, nunca dois de venda seguidos. E cada linha diz exatamente qual peça fazer.\n- A mistura: Metade dos posts para atrair, um terço para dar confiança, um quinto para vender. Nunca duas de venda seguidas, nem dois formatos iguais seguidos, e nenhum tema passa de 40% do mês.\n- Linha específica: \"Post sobre atendimento\" não ajuda ninguém. \"Carrossel: 5 frases para pedir orçamento, com a mensagem pronta, chamada salvar\" dá para fazer sem perguntar. Escreva assim.\n- Ensine o porquê e um passo: Conteúdo grátis ensina o porquê e um passo. O método inteiro e o serviço que a empresa vende ficam no produto.\n- No Agent Machine: O agente Conteúdo entrega calendário, linha editorial, carrossel com o texto de cada tela, legendas, stories e artigo, já com o público e a marca da memória da empresa."
+ },
+ {
+  "slug": "checklist-para-revisar-texto-feito-por-ia",
+  "titulo": "Checklist para revisar texto feito por IA",
+  "palavra_chave": "revisar texto feito por ia",
+  "intencao": "informacional",
+  "agentes": [
+   "revisor"
+  ],
+  "briefing": "Checklist copiável de revisão antes de publicar: nomes, números, preços, datas, links, promessas, tom, o que a IA inventou para preencher buraco. Ensinar a conferir contra uma fonte (a memória da empresa) e não contra a impressão. Fechar com o Revisor do Agent Machine fazendo isso antes de chegar ao dono."
+ },
+ {
+  "slug": "roteiro-de-reels-com-ia",
+  "titulo": "Roteiro de Reels com IA: 25 a 35 segundos que ensinam",
+  "palavra_chave": "roteiro de reels com ia",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "Reels que só divulga não prende. Veja a estrutura de um roteiro curto que abre forte, ensina algo que a pessoa aplica e fecha com chamada ligada ao que foi ensinado.",
+  "base": "Um roteiro de Reels de 25 a 35 segundos abre com a primeira palavra já forte, mostra a situação em que a pessoa se reconhece, ensina algo que ela aplica sozinha e fecha com uma chamada ligada ao que foi ensinado.\n- A abertura: A primeira palavra dita já no início: uma cena concreta, um contraste ou uma pergunta que dói.\n- Ensinar, não só divulgar: O ensino é algo que a pessoa aplica sozinha: a frase pronta, o pedido inteiro para copiar, o critério de decisão. A parte sobre a empresa fica curta.\n- Uma forma por vídeo: Demonstração, antes e depois, mito ou verdade, comparação de dois jeitos, passo a passo. Na série, só a identidade fica fixa; a forma muda.\n- O final: Chamada na tela ligada ao que foi ensinado e a frase final inteira. Nunca o mesmo cartão em todos. No Agent Machine, o agente Vídeo entrega o roteiro cena a cena, a legenda e o texto da capa."
+ },
+ {
+  "slug": "ia-para-consultoria",
+  "titulo": "IA para consultoria: diagnóstico, proposta e relatório",
+  "palavra_chave": "ia para consultoria",
+  "intencao": "comercial",
+  "agentes": [
+   "pesquisador",
+   "comercial",
+   "estrategista"
+  ],
+  "briefing": "Onde a IA ajuda uma consultoria sem tirar o método do consultor: pesquisa antes da reunião, roteiro de diagnóstico, proposta, relatório e plano de ação. O que continua sendo do consultor. Exemplos de pedidos prontos por etapa."
+ },
+ {
+  "slug": "a-preencher-ia-nao-inventa",
+  "titulo": "A PREENCHER: por que a IA deve deixar em branco o que não sabe",
+  "palavra_chave": "a preencher",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "Espaço em branco é melhor que preço chutado. Veja a regra que impede a IA de inventar dado da sua empresa.",
+  "base": "Quando a IA não tem um dado da empresa, ela deve deixar o espaço marcado como A PREENCHER e perguntar, em vez de inventar. Espaço em branco é melhor que preço chutado.\n- O que a IA faz sem a regra: O que ela não sabe, ela chuta: preço, desconto, jeito de falar. O texto parece pronto, e o erro só aparece quando o cliente lê.\n- A regra: O que falta fica marcado como A PREENCHER e vira pergunta. Os agentes não inventam dado da empresa. Todo fato que entra tem data e origem.\n- Um teste real: Pedimos uma proposta e proibimos a IA de perguntar. O que ela sabia, usou. O que não sabia, deixou em branco e avisou. A empresa do teste é uma ótica fictícia; o pedido e a resposta são reais, de 27/11/2026.\n- O Revisor confere: Antes de chegar a você, o Revisor confere links, datas, nomes e valores, um por um, contra a memória."
+ },
+ {
+  "slug": "ia-para-agencia-de-marketing",
+  "titulo": "IA para agência de marketing: o que delegar e o que não",
+  "palavra_chave": "ia para agência de marketing",
+  "intencao": "comercial",
+  "agentes": [
+   "conteudo",
+   "copy",
+   "trafego",
+   "inteligencia"
+  ],
+  "briefing": "Mapa de tarefas de agência (calendário, legenda, anúncio, relatório, briefing, aprovação) com o que dá para delegar à IA e o que fica com a equipe. Risco de misturar clientes e a regra de uma memória por cliente. Sem prometer escala ou renda."
+ },
+ {
+  "slug": "documentar-processos-da-empresa-com-ia",
+  "titulo": "Como documentar os processos da empresa com IA",
+  "palavra_chave": "como documentar os processos da empresa com ia",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "Tirar o processo da cabeça do dono e colocar no papel, de um jeito que outra pessoa consiga seguir. Veja o que um processo escrito precisa ter.",
+  "base": "Documentar um processo é tirar o jeito de fazer da cabeça do dono e colocar no papel, de um jeito que outra pessoa consiga seguir até no primeiro caso diferente. A IA ajuda a escrever o passo a passo, o checklist e o treinamento.\n- Por que fica na cabeça do dono: Tarefa que só o dono sabe fazer trava a empresa quando ele não está. Escrever é o primeiro passo para delegar.\n- O que um processo precisa ter: O passo a passo, as exceções e o primeiro teste num caso real: quem faz, quando e o que anotar.\n- Peça só o que precisa: Pediram checklist, vai o checklist. Sem plano de delegação que ninguém pediu.\n- No Agent Machine: O agente Processos entrega processo escrito, checklist de uma página, raio X da rotina, plano de delegação e roteiro de treinamento com o que a pessoa faz no primeiro dia."
+ },
+ {
+  "slug": "ia-para-escritorio-de-advocacia",
+  "titulo": "IA para escritório de advocacia: conteúdo e atendimento",
+  "palavra_chave": "ia para advogados",
+  "intencao": "comercial",
+  "agentes": [
+   "conteudo",
+   "atendimento",
+   "processos"
+  ],
+  "briefing": "Usos para o escritório: artigo que responde dúvida, resposta inicial a contato, organização de processos internos, ata de reunião. Citar com fonte oficial as regras de publicidade da advocacia (Provimento 205/2021 da OAB) e o que não fazer. Nada de parecer jurídico por IA. Dado de lei sempre com fonte e data."
+ },
+ {
+  "slug": "pesquisa-de-concorrentes-com-ia",
+  "titulo": "Pesquisa de concorrentes com IA, com fonte e data",
+  "palavra_chave": "pesquisa de concorrentes com ia, com fonte e data",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "Pesquisa de mercado sem fonte é opinião. Veja como comparar concorrentes do mesmo porte e da mesma região, com o que cada um vende e cobra.",
+  "base": "Uma pesquisa de concorrentes confiável traz, em cada linha, o que foi visto, onde e quando. Compare empresas do mesmo porte e da mesma região: o que vendem, o preço, o que o preço inclui e o que os clientes elogiam e reclamam.\n- Amostra certa: Para saber o que os vizinhos estão fazendo, olhe de 8 a 10 empresas da mesma cidade e do mesmo porte: o que publicam e o que os clientes dizem nas avaliações do mapa e da busca.\n- A tabela: O que cada um vende, preço, o que o preço inclui, promessa, prova que mostra, onde anuncia e a fonte.\n- Visto não é deduzido: De fora só se vê o que é público. O que foi deduzido fica marcado para confirmar, não vira fato.\n- No Agent Machine: O agente Pesquisador de mercado entrega resposta rápida com fonte, mapa de concorrentes, retrato do público, faixa de preço e raio X de cliente em potencial. O que fazer com isso fica com o Estrategista."
+ },
+ {
+  "slug": "ia-para-escritorio-de-contabilidade",
+  "titulo": "IA para escritório de contabilidade: rotina e cliente",
+  "palavra_chave": "ia para contabilidade",
+  "intencao": "comercial",
+  "agentes": [
+   "atendimento",
+   "processos",
+   "conteudo"
+  ],
+  "briefing": "Onde a IA ajuda o escritório contábil fora do cálculo: responder o cliente no mesmo tom, lembrete de documentos, processo escrito de onboarding, conteúdo que explica obrigação com fonte oficial (Receita Federal). O que nunca delegar: número fiscal sem conferência."
+ },
+ {
+  "slug": "plano-de-90-dias-com-ia",
+  "titulo": "Plano de 90 dias com IA, em uma tela",
+  "palavra_chave": "plano de 90 dias com ia, em uma tela",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "Um plano que cabe em uma tela: meta com número e data, a conta de onde sai o resultado, o gargalo e até três frentes. Veja como montar.",
+  "base": "Um plano de 90 dias que funciona cabe em uma tela: a meta com número e data, a conta de quanto falta e quanto cada frente pode render, o gargalo e no máximo três frentes, cada uma com responsável e número para acompanhar.\n- Meta vira conta: Quanto falta: a meta menos o resultado de hoje. Para cada frente, quanto ela pode render, com a conta à mostra.\n- Comece de onde já vem venda: Antes de abrir canal novo, veja de onde as vendas já vêm: indicação, cliente que volta, busca, anúncio. O que já vende quase sem esforço rende mais reforçado do que canal do zero.\n- Até três frentes: Mais do que isso vira lista de desejos. Cada frente com responsável e um número para acompanhar.\n- No Agent Machine: O agente Estrategista entrega plano de 90 dias, plano de lançamento, as três prioridades da semana, desenho de oferta e comparação de caminhos numa decisão cara."
+ },
+ {
+  "slug": "ia-para-arquitetos",
+  "titulo": "IA para arquitetos: proposta, briefing e conteúdo",
+  "palavra_chave": "ia para arquitetos",
+  "intencao": "comercial",
+  "agentes": [
+   "comercial",
+   "conteudo",
+   "marca"
+  ],
+  "briefing": "Briefing com o cliente transformado em escopo, proposta com o que está incluso, conteúdo de obra e bastidor, respostas a dúvidas frequentes de quem vai reformar. Exemplo de pedido pronto para cada um."
+ },
+ {
+  "slug": "resposta-ao-cliente-com-ia-no-tom-da-empresa",
+  "titulo": "Resposta ao cliente com IA, no tom da empresa",
+  "palavra_chave": "resposta ao cliente com ia, no tom da empresa",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "Resposta de cliente que resolve na primeira mensagem: reconhece, responde direto e diz o próximo passo. Sem inventar preço nem prazo.",
+  "base": "Uma boa resposta ao cliente tem três partes: reconhece, responde direto e diz o próximo passo. Preço, prazo e garantia só entram com registro da empresa; o que não tem base vira uma resposta que não promete nada.\n- Três partes: Reconhece, responde direto, diz o próximo passo. Resposta de preço nunca vai sozinha: termina numa pergunta que faz a conversa andar, como para quando ou para quem.\n- Só o que a empresa sabe: Preço, prazo, estoque e garantia só com registro. Nunca estime nem arredonde.\n- Jeito de gente: Frases curtas, no jeito de falar da marca. Sem frase de sistema como \"informo que\" ou \"fico à disposição\".\n- No Agent Machine: O agente Atendimento escreve a resposta no tom da empresa para você enviar, além de respostas padrão, plano para cliente insatisfeito e pós-venda. Quem envia é você."
+ },
+ {
+  "slug": "ia-para-autonomo",
+  "titulo": "IA para autônomo: uma equipe quando você trabalha sozinho",
+  "palavra_chave": "ia para autônomo",
+  "intencao": "comercial",
+  "agentes": [
+   "orquestrador",
+   "conteudo",
+   "comercial",
+   "atendimento"
+  ],
+  "briefing": "O autônomo faz venda, entrega, conteúdo e atendimento. Mostrar como dividir a semana: o que a IA prepara para ele aprovar em cada frente. Sem prometer mais clientes; o ganho é começar do rascunho pronto em vez do zero."
+ },
+ {
+  "slug": "obsidian-para-empresa",
+  "titulo": "Obsidian para empresa: o que é e por que usar como memória",
+  "palavra_chave": "obsidian para empresa",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "O Obsidian é um programa gratuito que abre uma pasta de textos no seu computador. Veja por que ele serve de segundo cérebro para a empresa.",
+  "base": "O Obsidian é um programa gratuito que abre e organiza uma pasta de textos no seu computador. No Agent Machine, essa pasta é o segundo cérebro da empresa, e os agentes de IA leem tudo antes de trabalhar.\n- É só uma pasta de textos: Nada fica preso a um sistema. São notas de texto no seu computador, que você abre, lê e corrige quando quiser.\n- O que vai dentro: O que a empresa sabe: quem compra, quanto custa, como a marca fala e o que já foi decidido.\n- Montagem guiada: Você não precisa montar sozinho. A máquina pergunta sobre a empresa, cria a memória e termina com a primeira entrega.\n- Requisitos: Computador com Mac ou Windows, o Claude Code com uma assinatura do Claude e o Obsidian, que é gratuito."
+ },
+ {
+  "slug": "diferenca-entre-prompt-assistente-e-agente-de-ia",
+  "titulo": "Prompt, assistente e agente de IA: qual a diferença",
+  "palavra_chave": "o que é agente de ia",
+  "intencao": "informacional",
+  "agentes": [
+   "orquestrador"
+  ],
+  "briefing": "Definições claras e citáveis (AEO) de prompt, assistente e agente, com exemplo de empresa para cada. Fonte oficial da Anthropic sobre agentes. O que um agente precisa para não ser genérico: função, memória, ferramentas e alguém que confere."
+ },
+ {
+  "slug": "anuncio-com-ia-controle-e-variacao",
+  "titulo": "Anúncio com IA: controle, variação e gancho",
+  "palavra_chave": "anúncio com ia",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "Pedir \"um anúncio\" para a IA dá um texto. Pedir controle e variação, com ganchos de tipos diferentes, dá um teste. Veja como.",
+  "base": "Para testar anúncio com IA, peça duas versões: o controle e a variação, cada uma com um gancho de tipo diferente. Escreva de 5 a 10 ganchos antes de escolher.\n- Ganchos de tipos diferentes: Espelho (a cena que o cliente vive), objeção respondida, curiosidade, \"como fazer X sem Y\" e prova com número. Escreva de 5 a 10 e escolha.\n- Sem fato, o título muda de tipo: Faltou o número ou o caso? O título troca para pergunta ou curiosidade, em vez de prometer o que não tem prova.\n- Anúncio e página ligados: O anúncio repete a promessa e a palavra-chave da página, não o texto inteiro.\n- No Agent Machine: O agente Copy entrega controle e variação com o cartão de cada versão, e o agente Tráfego planeja a campanha e lê o resultado. Nada é gasto sem a sua aprovação."
+ },
+ {
+  "slug": "o-que-e-um-plugin-do-claude-code",
+  "titulo": "O que é um plugin do Claude Code e como instalar",
+  "palavra_chave": "plugin claude code",
+  "intencao": "informacional",
+  "agentes": [
+   "orquestrador"
+  ],
+  "briefing": "Explicar plugin, agentes e skills do Claude Code com a documentação oficial da Anthropic (code.claude.com). Passo a passo de instalação em linguagem de leigo. O Agent Machine como exemplo de plugin com 15 agentes. Sem prometer o que a documentação não diz."
+ },
+ {
+  "slug": "chatgpt-ou-claude-code-para-empresa",
+  "titulo": "ChatGPT ou Claude Code para empresa: o que muda",
+  "palavra_chave": "chatgpt ou claude code para empresa",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "A diferença não é o modelo de IA, é a memória e a equipe. Veja o que muda quando a IA lê a empresa antes de trabalhar.",
+  "base": "A diferença está na memória e na equipe. Numa conversa comum você explica a empresa toda vez e confere tudo sozinho. No Agent Machine, que roda no Claude Code, os agentes leem a memória antes de trabalhar e o Revisor confere antes de chegar a você.\n- Conversa comum: Você explica a empresa toda vez. Quantas vezes você explicou a sua empresa para a IA esta semana?\n- Memória: Os agentes leem quem é o cliente, quanto custa, como a marca fala e o que já foi decidido antes de escrever.\n- Onde roda: O Agent Machine não funciona dentro do ChatGPT. Roda no Claude Code, o programa da Anthropic, com uma conta do Claude.\n- Precisa programar?: Não. Você copia uma linha do e-mail, cola e, a partir daí, conversa por texto, como falaria com alguém da equipe."
+ },
+ {
+  "slug": "tom-de-voz-da-marca-com-ia",
+  "titulo": "Tom de voz da marca: como a IA aprende a falar como você",
+  "palavra_chave": "tom de voz da marca",
+  "intencao": "informacional",
+  "agentes": [
+   "marca",
+   "copy"
+  ],
+  "briefing": "Como escrever o guia de voz em uma página: palavras que usa, palavras que nunca usa, como trata o cliente, exemplos certos e errados. Mostrar o molde para copiar. Na memória, a IA lê isso antes de escrever."
+ },
+ {
+  "slug": "quanto-tempo-leva-um-pedido-a-ia",
+  "titulo": "Quanto tempo a IA leva para entregar um trabalho pronto",
+  "palavra_chave": "quanto tempo a ia leva para entregar um trabalho pronto",
+  "intencao": "informacional",
+  "agentes": [],
+  "briefing": "Resposta instantânea e trabalho conferido são coisas diferentes. Veja por que um pedido leva de 3 a 7 minutos no Agent Machine.",
+  "base": "Nos testes do Agent Machine, cada pedido leva de 3 a 7 minutos, já com a conferência do Revisor. Não é resposta instantânea: a equipe lê a memória da empresa e confere antes de entregar.\n- O que acontece nesses minutos: O Orquestrador consulta a memória e só pergunta o que ela não responde. O agente do setor faz o trabalho. O Revisor confere a entrega com a memória.\n- Um exemplo: O pedido de reunião mostrado na página do Agent Machine levou 2 minutos e 48 segundos.\n- Um agente por vez: Por padrão, a máquina aciona um agente por vez. Cada pedido consome parte do limite de uso do seu plano do Claude.\n- Rápido e genérico ou conferido: A resposta em segundos serve para qualquer empresa. O trabalho conferido chega com o jeito da sua, pronto para você aprovar."
+ },
+ {
+  "slug": "follow-up-de-vendas-com-ia",
+  "titulo": "Follow-up de vendas com IA: a sequência depois da proposta",
+  "palavra_chave": "follow up de vendas",
+  "intencao": "informacional",
+  "agentes": [
+   "comercial"
+  ],
+  "briefing": "Sequência de acompanhamento depois da proposta: quando, por qual canal, o que dizer em cada contato, quando parar. Mensagens prontas para copiar. Sem pressão falsa nem urgência inventada."
+ },
+ {
+  "slug": "respostas-para-objecoes-de-venda",
+  "titulo": "Respostas para objeções de venda: está caro, vou pensar",
+  "palavra_chave": "objeções de venda",
+  "intencao": "informacional",
+  "agentes": [
+   "comercial",
+   "atendimento"
+  ],
+  "briefing": "As objeções mais comuns de serviço (está caro, vou pensar, preciso falar com sócio, já tenho alguém) com o que cada uma costuma esconder e uma resposta pronta. A resposta usa fatos da empresa, nunca desconto inventado."
+ },
+ {
+  "slug": "orcamento-rapido-com-ia",
+  "titulo": "Orçamento rápido com IA: valor, incluso, condição e validade",
+  "palavra_chave": "como fazer orçamento",
+  "intencao": "informacional",
+  "agentes": [
+   "comercial"
+  ],
+  "briefing": "Estrutura de orçamento que o cliente entende em uma tela: valor, o que está incluso, o que não está, condição, prazo e validade. Molde para copiar. O preço vem da tabela da empresa, nunca chutado."
+ },
+ {
+  "slug": "linha-editorial-para-instagram",
+  "titulo": "Linha editorial para Instagram em uma hora",
+  "palavra_chave": "linha editorial",
+  "intencao": "informacional",
+  "agentes": [
+   "conteudo"
+  ],
+  "briefing": "Montar de 2 a 3 séries fixas com nome, dia, formato e objetivo, cada uma com 4 pautas, em uma hora. Exemplo completo para uma consultoria e para um prestador de serviço. Pautas tiradas de dúvidas reais do cliente."
+ },
+ {
+  "slug": "pagina-de-vendas-com-ia",
+  "titulo": "Página de vendas com IA: a ordem que convence",
+  "palavra_chave": "página de vendas",
+  "intencao": "informacional",
+  "agentes": [
+   "site",
+   "copy"
+  ],
+  "briefing": "A ordem das seções de uma página de vendas de serviço, o que vai em cada uma e o que derruba a confiança (depoimento sem nome, número sem fonte, promessa vaga). Checklist de conferência antes de publicar. Página rápida e legível no celular."
+ },
+ {
+  "slug": "onboarding-de-cliente-com-ia",
+  "titulo": "Onboarding de cliente: o primeiro dia escrito",
+  "palavra_chave": "onboarding de clientes",
+  "intencao": "informacional",
+  "agentes": [
+   "processos",
+   "atendimento"
+  ],
+  "briefing": "Processo escrito do que acontece depois que o cliente compra: boas-vindas, o que ele precisa mandar, quem fala com ele, quando é a primeira entrega. Molde de mensagem de boas-vindas e checklist interno."
+ },
+ {
+  "slug": "pos-venda-com-ia",
+  "titulo": "Pós-venda com IA: o cliente que volta e indica",
+  "palavra_chave": "pós-venda",
+  "intencao": "informacional",
+  "agentes": [
+   "atendimento",
+   "comercial"
+  ],
+  "briefing": "Pós-venda de serviço: conferir se deu certo, pedir avaliação no momento certo, pedido de indicação sem constrangimento, oferta de continuidade. Mensagens prontas. Avaliação só real, nunca comprada ou inventada."
+ },
+ {
+  "slug": "relatorio-de-trafego-pago-com-ia",
+  "titulo": "Relatório de tráfego pago que o dono entende",
+  "palavra_chave": "relatório de tráfego pago",
+  "intencao": "informacional",
+  "agentes": [
+   "trafego"
+  ],
+  "briefing": "O relatório em uma tela: quanto gastou, quanto voltou, o que funcionou, o que muda. Período curto é hipótese, não conclusão. Métricas que importam para serviço (custo por contato, contato que virou venda). Nada é gasto sem aprovação."
+ },
+ {
+  "slug": "tres-prioridades-da-semana",
+  "titulo": "As três prioridades da semana: como escolher",
+  "palavra_chave": "prioridades da semana",
+  "intencao": "informacional",
+  "agentes": [
+   "estrategista",
+   "reunioes"
+  ],
+  "briefing": "Como escolher só três coisas para a semana a partir da meta: o que destrava venda, o que só o dono faz, o que pode esperar. Molde de revisão de 15 minutos na segunda-feira."
+ },
+ {
+  "slug": "ia-aprende-com-as-entregas",
+  "titulo": "Como fazer a IA aprender com o que deu certo",
+  "palavra_chave": "ia que aprende",
+  "intencao": "informacional",
+  "agentes": [
+   "inteligencia"
+  ],
+  "briefing": "A IA não aprende sozinha entre conversas: o que funciona precisa ser registrado. Formato 'quando X, fizemos Y, deu Z'. Correção que o dono fez duas vezes vira regra. É isso que o agente Inteligência guarda na memória."
+ },
+ {
+  "slug": "briefing-de-cliente-com-ia",
+  "titulo": "Briefing de cliente: as perguntas que evitam retrabalho",
+  "palavra_chave": "briefing de cliente",
+  "intencao": "informacional",
+  "agentes": [
+   "estrategista",
+   "comercial"
+  ],
+  "briefing": "Perguntas de briefing para serviço criativo ou de consultoria, separadas por objetivo, público, prazo, orçamento, referências e o que não pode. Molde para copiar. O que fazer quando o cliente não sabe responder."
+ },
+ {
+  "slug": "conteudo-para-linkedin-com-ia",
+  "titulo": "Conteúdo para LinkedIn com IA, sem cara de robô",
+  "palavra_chave": "conteúdo para linkedin",
+  "intencao": "informacional",
+  "agentes": [
+   "conteudo",
+   "marca"
+  ],
+  "briefing": "Post de LinkedIn para consultor e profissional liberal: abertura, caso ou aprendizado, um ponto prático, chamada. O que denuncia texto de IA (frases de efeito, listas vazias) e como evitar. Fontes oficiais do LinkedIn quando citar formato."
+ },
+ {
+  "slug": "quanto-custa-o-claude-para-empresa",
+  "titulo": "Quanto custa o Claude para usar na empresa",
+  "palavra_chave": "quanto custa o claude",
+  "intencao": "comercial",
+  "agentes": [
+   "orquestrador"
+  ],
+  "briefing": "Os planos do Claude com fonte oficial da Anthropic (claude.com/pricing) e data de acesso, sem copiar número que não esteja na página. O que é limite de uso na prática. Separar: assinatura do Claude (mensal, com a Anthropic) e o Agent Machine (pagamento único de R$ 147)."
+ }
+]

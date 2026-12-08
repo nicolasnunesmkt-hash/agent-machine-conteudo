@@ -1,0 +1,56 @@
+{
+ "ia-escreve-texto-generico": {
+  "titulo": "Por que a IA escreve texto genérico para a sua empresa",
+  "descricao": "A IA não conhece a sua empresa: sem memória, ela escreve um texto que serve para qualquer um e chuta preço, desconto e jeito de falar. Veja a saída.",
+  "data": "2026-12-02",
+  "palavras": 128
+ },
+ "segundo-cerebro-para-empresa": {
+  "titulo": "O que é um segundo cérebro para empresa",
+  "descricao": "Segundo cérebro é uma pasta no seu computador onde fica guardado o que a sua empresa sabe: quem compra, quanto custa, como a marca fala, o que já foi decidido.",
+  "data": "2026-12-02",
+  "palavras": 120
+ },
+ "agentes-de-ia-para-pequena-empresa": {
+  "titulo": "Agentes de IA para pequena empresa: um agente para cada função",
+  "descricao": "Em muita empresa pequena o dono é o designer, o redator e o atendente ao mesmo tempo. Com agentes de IA, cada função vira um agente que conhece a empresa.",
+  "data": "2026-12-02",
+  "palavras": 102
+ },
+ "proposta-comercial-com-ia": {
+  "titulo": "Proposta comercial com IA sem preço chutado",
+  "descricao": "Num teste real, pedimos uma proposta e proibimos a IA de perguntar. O que ela sabia, usou. O que não sabia, deixou em branco e avisou.",
+  "data": "2026-12-02",
+  "palavras": 139
+ },
+ "claude-code-para-dono-de-empresa": {
+  "titulo": "Claude Code para dono de empresa, sem programar",
+  "descricao": "O Claude Code é o programa da Anthropic onde o Agent Machine roda. Você instala com uma linha copiada do e-mail e depois conversa por texto.",
+  "data": "2026-12-02",
+  "palavras": 147
+ },
+ "ia-que-nao-publica-sozinha": {
+  "titulo": "IA que não publica sozinha: o papel do Revisor e da sua aprovação",
+  "descricao": "Memória, equipe e revisor fazem a IA trabalhar para a empresa. No Agent Machine, nada é publicado, enviado ou gasto sem a sua aprovação.",
+  "data": "2026-12-02",
+  "palavras": 147
+ },
+ "quanto-custa-equipe-de-ia": {
+  "titulo": "Quanto custa ter uma equipe de IA na empresa",
+  "descricao": "Some o que você paga por mês para ter quem escreva, crie e responda pela empresa. Veja o que é pagamento único e o que é mensal numa equipe de IA.",
+  "data": "2026-12-04",
+  "palavras": 140
+ },
+ "ata-de-reuniao-com-ia": {
+  "titulo": "Ata de reunião com IA: decisão, tarefa e prazo",
+  "descricao": "Uma ata boa não narra a conversa. Ela separa o que foi decidido, quem faz o quê até quando e o que ficou em aberto. Veja como a IA monta isso.",
+  "data": "2026-12-06",
+  "palavras": 123
+ },
+ "ia-para-agencia-uma-memoria-por-cliente": {
+  "titulo": "IA para agência: uma memória por cliente, sem misturar",
+  "descricao": "Agência que usa IA corre o risco de misturar o tom e os dados de um cliente no outro. A saída é uma memória separada para cada empresa.",
+  "data": "2026-12-08",
+  "palavras": 128
+ }
+}

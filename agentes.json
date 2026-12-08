@@ -1,0 +1,77 @@
+[
+ {
+  "slug": "orquestrador",
+  "nome": "Orquestrador",
+  "funcao": "O chefe da equipe. Recebe o pedido, lê a memória e aciona o agente certo."
+ },
+ {
+  "slug": "estrategista",
+  "nome": "Estrategista",
+  "funcao": "Define o plano, as metas e a ordem das ações."
+ },
+ {
+  "slug": "pesquisador",
+  "nome": "Pesquisador de mercado",
+  "funcao": "Levanta concorrentes, público, preços e oportunidades."
+ },
+ {
+  "slug": "marca",
+  "nome": "Marca e design",
+  "funcao": "Cuida da identidade e orienta as peças visuais."
+ },
+ {
+  "slug": "copy",
+  "nome": "Copy",
+  "funcao": "Escreve página de venda, anúncio, e-mail e oferta."
+ },
+ {
+  "slug": "conteudo",
+  "nome": "Conteúdo",
+  "funcao": "Planeja e escreve calendário, posts, carrosséis e legendas."
+ },
+ {
+  "slug": "video",
+  "nome": "Vídeo",
+  "funcao": "Roteiriza e planeja Reels, anúncio em vídeo e vídeo longo."
+ },
+ {
+  "slug": "site",
+  "nome": "Site e páginas",
+  "funcao": "Escreve e estrutura página de venda, link da bio e site simples."
+ },
+ {
+  "slug": "trafego",
+  "nome": "Tráfego",
+  "funcao": "Planeja a campanha e lê o resultado dos anúncios."
+ },
+ {
+  "slug": "comercial",
+  "nome": "Comercial e propostas",
+  "funcao": "Prepara proposta, orçamento e a condução da venda."
+ },
+ {
+  "slug": "atendimento",
+  "nome": "Atendimento",
+  "funcao": "Escreve a resposta ao cliente no tom da empresa, para você enviar."
+ },
+ {
+  "slug": "processos",
+  "nome": "Processos",
+  "funcao": "Transforma o jeito de fazer em passo a passo."
+ },
+ {
+  "slug": "reunioes",
+  "nome": "Reuniões e tarefas",
+  "funcao": "Transforma reunião em decisão, tarefa e registro."
+ },
+ {
+  "slug": "inteligencia",
+  "nome": "Inteligência",
+  "funcao": "Guarda e organiza a memória da empresa."
+ },
+ {
+  "slug": "revisor",
+  "nome": "Revisor",
+  "funcao": "Confere cada entrega antes de chegar a você."
+ }
+]
