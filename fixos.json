@@ -24,10 +24,11 @@
   "palavras": 139
  },
  "claude-code-para-dono-de-empresa": {
-  "titulo": "Claude Code para dono de empresa, sem programar",
-  "descricao": "O Claude Code é o programa da Anthropic onde o Agent Machine roda. Você instala com uma linha copiada do e-mail e depois conversa por texto.",
+  "titulo": "Claude para pequenas empresas: o que usar e por onde começar",
+  "descricao": "Claude para pequenas empresas sem programar: quando usar a conversa, os Projetos ou o Claude Code, um plano de cinco dias e o arquivo de fatos para copiar.",
   "data": "2026-12-02",
-  "palavras": 147
+  "palavras": 1500,
+  "proprio": true
  },
  "ia-que-nao-publica-sozinha": {
   "titulo": "IA que não publica sozinha: o papel do Revisor e da sua aprovação",
@@ -36,10 +37,11 @@
   "palavras": 147
  },
  "quanto-custa-equipe-de-ia": {
-  "titulo": "Quanto custa ter uma equipe de IA na empresa",
-  "descricao": "Some o que você paga por mês para ter quem escreva, crie e responda pela empresa. Veja o que é pagamento único e o que é mensal numa equipe de IA.",
+  "titulo": "Quanto custa ter um agente de IA na empresa: a conta certa",
+  "descricao": "Quanto custa ter um agente de IA: os cinco custos que aparecem na conta, as três formas de cobrança e uma planilha simples para decidir antes de contratar.",
   "data": "2026-12-04",
-  "palavras": 140
+  "palavras": 1500,
+  "proprio": true
  },
  "ata-de-reuniao-com-ia": {
   "titulo": "Ata de reunião com IA: decisão, tarefa e prazo",
@@ -52,5 +54,61 @@
   "descricao": "Agência que usa IA corre o risco de misturar o tom e os dados de um cliente no outro. A saída é uma memória separada para cada empresa.",
   "data": "2026-12-08",
   "palavras": 128
+ },
+ "agentes-prontos-para-claude-code": {
+  "titulo": "Agentes prontos para Claude Code: como escolher e instalar",
+  "descricao": "Onde encontrar agentes prontos para Claude Code, como conferir antes de instalar, um agente de revisão para copiar e o que falta para usar na empresa.",
+  "data": "2026-12-17",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-para-agencia-de-marketing": {
+  "titulo": "Claude para agência de marketing: um espaço por cliente",
+  "descricao": "Como usar o Claude em agência de marketing sem misturar clientes: a ficha de cada conta, o que delegar, o fluxo de aprovação e um exemplo real de entrega.",
+  "data": "2026-12-15",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-para-arquitetos": {
+  "titulo": "Claude para arquitetos: da reunião à proposta clara",
+  "descricao": "Claude para arquitetos além da imagem: transforme a conversa com o cliente em briefing, escopo e proposta, com o que pede o código do CAU e um exemplo real.",
+  "data": "2026-12-25",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-para-contabilidade": {
+  "titulo": "Claude para contabilidade: cobrar documento sem desgaste",
+  "descricao": "Claude para contabilidade fora do cálculo: rotina de cobrança de documentos, mensagens prontas para copiar, sigilo do cliente e o que nunca delegar à IA.",
+  "data": "2026-12-21",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-para-gestor-de-trafego": {
+  "titulo": "Claude para gestor de tráfego: leitura de campanha sem chute",
+  "descricao": "Claude para gestor de tráfego na prática: a tabela que você exporta, o pedido de leitura, um exemplo real de cortar, manter e testar, e os erros da IA com número.",
+  "data": "2026-12-23",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-para-social-media": {
+  "titulo": "Claude para social media: do briefing ao mês pronto",
+  "descricao": "Claude para social media que atende clientes: como montar o mês em uma tarde, fugir da legenda com cara de IA, receber a aprovação e guardar o que funcionou.",
+  "data": "2026-12-19",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-para-vendas": {
+  "titulo": "Claude para vendas: o que dizer depois do \"vou pensar\"",
+  "descricao": "Claude para vendas de serviço: prepare a conversa, responda objeções sem dar desconto e siga uma sequência real de cinco mensagens depois da proposta enviada.",
+  "data": "2026-12-27",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "time-de-agentes-claude-code": {
+  "titulo": "Time de agentes no Claude Code: quando vale e como montar",
+  "descricao": "Subagentes, agent teams ou um orquestrador: entenda a diferença, veja qual serve para a sua empresa e monte um time de três agentes com um modelo pronto.",
+  "data": "2026-12-29",
+  "palavras": 1500,
+  "proprio": true
  }
 }

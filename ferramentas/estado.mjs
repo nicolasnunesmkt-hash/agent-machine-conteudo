@@ -52,7 +52,8 @@ console.log(JSON.stringify({
   hoje, pode_publicar_novo: pode, ultimo_post_novo: ultimo,
   motivo: pode ? 'ok' : `último post novo em ${ultimo}: hoje é dia de aprofundar um post curto`,
   publicados,
-  aprofundar: Object.entries(fixos).filter(([s]) => agenda.info[s].origem === 'fixo').sort((a, b) => (a[1].data < b[1].data ? -1 : 1))
+  aprofundar: Object.entries(fixos).filter(([s, i]) => agenda.info[s].origem === 'fixo' && !i.proprio)   // proprio: já escrito na versão longa no repo do código
+    .sort((a, b) => (a[1].data < b[1].data ? -1 : 1))
     .map(([s, i]) => ({ slug: s, titulo: i.titulo, data: i.data, url: `https://agentmachine.com.br/conteudo/${s}` })),
   proximas_pautas: pautas.filter((p) => !agenda.posts[p.slug]).slice(0, 5),
   pautas_restantes: pautas.filter((p) => !agenda.posts[p.slug]).length,
