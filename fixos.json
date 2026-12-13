@@ -110,5 +110,26 @@
   "data": "2026-12-29",
   "palavras": 1500,
   "proprio": true
+ },
+ "cliente-pediu-orcamento-e-sumiu": {
+  "titulo": "Cliente pediu orçamento e sumiu: o que mandar agora",
+  "descricao": "O cliente pediu orçamento e sumiu? Veja o que mandar em cada dia, quatro mensagens prontas para adaptar, quando parar e como evitar o silêncio na próxima.",
+  "data": "2026-12-18",
+  "palavras": 1549,
+  "proprio": true
+ },
+ "nao-sei-o-que-postar-no-instagram-da-empresa": {
+  "titulo": "Não sei o que postar no Instagram da empresa: como resolver",
+  "descricao": "Não sabe o que postar no Instagram da empresa? Faça uma lista com perguntas de clientes, escolha três tipos de post e monte um mês que cabe no seu tempo.",
+  "data": "2026-12-20",
+  "palavras": 1512,
+  "proprio": true
+ },
+ "por-que-meu-anuncio-nao-vende": {
+  "titulo": "Por que meu anúncio não vende? Ache onde a venda para",
+  "descricao": "Seu anúncio não vende? Descubra se o problema está no texto, no público, na página ou no atendimento, e reescreva a mensagem com um modelo para copiar.",
+  "data": "2026-12-22",
+  "palavras": 1503,
+  "proprio": true
  }
 }
