@@ -26,7 +26,7 @@
  "claude-code-para-dono-de-empresa": {
   "titulo": "Claude para pequenas empresas: o que usar e por onde começar",
   "descricao": "Claude para pequenas empresas sem programar: quando usar a conversa, os Projetos ou o Claude Code, um plano de cinco dias e o arquivo de fatos para copiar.",
-  "data": "2026-12-02",
+  "data": "2026-12-16",
   "palavras": 1500,
   "proprio": true
  },
@@ -39,7 +39,7 @@
  "quanto-custa-equipe-de-ia": {
   "titulo": "Quanto custa ter um agente de IA na empresa: a conta certa",
   "descricao": "Quanto custa ter um agente de IA: os cinco custos que aparecem na conta, as três formas de cobrança e uma planilha simples para decidir antes de contratar.",
-  "data": "2026-12-04",
+  "data": "2026-12-14",
   "palavras": 1500,
   "proprio": true
  },
@@ -128,8 +128,127 @@
  "por-que-meu-anuncio-nao-vende": {
   "titulo": "Por que meu anúncio não vende? Ache onde a venda para",
   "descricao": "Seu anúncio não vende? Descubra se o problema está no texto, no público, na página ou no atendimento, e reescreva a mensagem com um modelo para copiar.",
-  "data": "2026-12-22",
+  "data": "2026-12-24",
   "palavras": 1503,
+  "proprio": true
+ },
+ "plugins-do-claude": {
+  "titulo": "Plugins do Claude: o que são, como instalar e o que checar",
+  "descricao": "O que é um plugin do Claude, a diferença para skill, como instalar no app, no Cowork e no Claude Code e o checklist de segurança antes de instalar.",
+  "data": "2026-12-19",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-no-excel": {
+  "titulo": "Claude no Excel: como instalar, usar e o que conferir",
+  "descricao": "Claude no Excel de três jeitos: suplemento oficial, arquivo enviado no chat e planilha nova. Veja planos, instalação, limites e pedidos prontos para copiar.",
+  "data": "2027-01-06",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "como-usar-o-claude-code": {
+  "titulo": "Como usar o Claude Code: instalação e primeiros pedidos",
+  "descricao": "Como usar o Claude Code sem ser programador: o que precisa, app ou terminal, instalação no Mac e no Windows, primeiros pedidos e como trabalhar com segurança.",
+  "data": "2026-12-26",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-no-powerpoint": {
+  "titulo": "Claude no PowerPoint: do roteiro aos slides da empresa",
+  "descricao": "Claude no PowerPoint de três jeitos: suplemento oficial, arquivo no chat e apresentação nova. Veja planos, instalação, roteiro pronto e o que revisar antes.",
+  "data": "2027-01-30",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-para-empresas": {
+  "titulo": "Claude para empresas: o mapa para decidir onde usar",
+  "descricao": "Claude para empresas de serviço: quando usar a conversa, o Cowork ou o Claude Code, o que montar primeiro, cinco usos com pedido pronto e regras para a equipe.",
+  "data": "2026-12-21",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "como-criar-skill-no-claude": {
+  "titulo": "Como criar skill no Claude: a primeira, passo a passo",
+  "descricao": "Como criar skill no Claude sem programar: escolha a tarefa, peça o rascunho ao Claude, copie um SKILL.md completo, instale, teste com três casos e corrija.",
+  "data": "2027-01-12",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "conectores-do-claude": {
+  "titulo": "Conectores do Claude: o que são, como ligar e os riscos",
+  "descricao": "Conectores do Claude explicados para dono de empresa: o que são, como ligar e desligar, que permissão dar, quais os riscos e a relação com MCP e plugins.",
+  "data": "2027-01-15",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "como-criar-agente-de-ia-no-claude": {
+  "titulo": "Como criar um agente de IA no Claude, sem programar",
+  "descricao": "Como criar um agente de IA no Claude: a diferença entre Projeto, skill e agente, a ficha para preencher, um arquivo pronto para copiar e como testar.",
+  "data": "2027-01-18",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-projetos": {
+  "titulo": "Claude Projetos: como organizar clientes sem misturar",
+  "descricao": "Claude Projetos na prática: o que passa de uma conversa para outra, que arquivos subir, como separar a memória de cada cliente e o que muda na versão nova.",
+  "data": "2027-01-24",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-com-obsidian": {
+  "titulo": "Claude com Obsidian: como ligar os dois na sua empresa",
+  "descricao": "Claude com Obsidian na prática: três jeitos de ligar, o conector oficial, a pasta para copiar, o CLAUDE.md pronto e o que nunca deixar no cofre.",
+  "data": "2026-12-31",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-ou-chatgpt-para-empresa": {
+  "titulo": "Claude ou ChatGPT para empresa: como escolher sem achismo",
+  "descricao": "Claude ou ChatGPT para empresa: o que cada um tem nas páginas oficiais, quando o ChatGPT serve melhor, quando o Claude serve melhor e um teste para decidir.",
+  "data": "2027-01-09",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "como-usar-o-claude": {
+  "titulo": "Como usar o Claude: guia do zero para quem tem empresa",
+  "descricao": "Como usar o Claude no trabalho: onde abrir, o que o plano grátis faz, Projetos, memória, arquivos, artefatos e os primeiros pedidos que valem a pena.",
+  "data": "2026-12-22",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "skills-do-claude": {
+  "titulo": "Skills do Claude: o que são, como instalar e criar a sua",
+  "descricao": "O que são skills do Claude, onde funcionam no app, no Cowork e no Claude Code, como instalar e um SKILL.md para copiar e adaptar à sua empresa.",
+  "data": "2026-12-18",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-cowork": {
+  "titulo": "Claude Cowork: o que é e como usar na sua empresa",
+  "descricao": "O que é o Claude Cowork, em que planos e onde roda, a primeira tarefa passo a passo, permissões, tarefas agendadas e quando usar o Claude Code.",
+  "data": "2026-12-20",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "claude-para-advogados": {
+  "titulo": "Claude para advogados: sigilo, conferência e usos",
+  "descricao": "Claude para advogados: o que a OAB recomenda, como cada plano trata os dados, a conferência de cada citação e pedidos prontos para a rotina do escritório.",
+  "data": "2027-01-27",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "prompts-para-claude": {
+  "titulo": "Prompts para Claude: 6 pedidos prontos para empresa",
+  "descricao": "Prompts para Claude prontos para copiar: proposta, retorno ao cliente, ata, conteúdo, revisão e pesquisa, com o que trocar e o que conferir em cada um.",
+  "data": "2027-01-21",
+  "palavras": 1500,
+  "proprio": true
+ },
+ "quanto-custa-o-claude": {
+  "titulo": "Quanto custa o Claude: qual plano serve para a sua empresa",
+  "descricao": "Quanto custa o Claude para uma empresa: o que muda entre os planos, quantas pessoas cada um exige, o que mais entra na conta e uma ficha para calcular.",
+  "data": "2027-01-03",
+  "palavras": 1500,
   "proprio": true
  }
 }
