@@ -231,8 +231,8 @@
   "proprio": true
  },
  "claude-para-advogados": {
-  "titulo": "Claude para advogados: sigilo, conferência e usos",
-  "descricao": "Claude para advogados: o que a OAB recomenda, como cada plano trata os dados, a conferência de cada citação e pedidos prontos para a rotina do escritório.",
+  "titulo": "Claude para advogados: rotina do escritório e pedidos",
+  "descricao": "Claude para advogados na rotina do escritório: mensagens, atas, propostas de honorários, documentos pendentes e pedidos prontos para copiar e preencher.",
   "data": "2027-01-27",
   "palavras": 1500,
   "proprio": true
